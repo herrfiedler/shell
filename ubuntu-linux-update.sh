@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# Systemupdate-Skript für Debian/Ubuntu Linux (APT)
+# Debian/Ubuntu Linux Update Skript (APT)
 # Autor: Herr Fiedler
 # Lizenz: MIT License
 # Dieses Skript aktualisiert das System und räumt alte Dateien auf.
